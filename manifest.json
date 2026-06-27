@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Text Highlighter",
+  "version": "1.1",
+  "description": "Finds and highlights text, showing status in the popup.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

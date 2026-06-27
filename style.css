@@ -1,0 +1,8 @@
+.my-custom-highlight {
+  background-color: #ffeb3b;
+  color: #000000;
+  font-weight: bold;
+  font-size: 500%;
+  border-radius: 3px;
+  padding: 0 2px;
+}
